@@ -1,0 +1,7 @@
+flask
+werkzeug
+ultralytics
+onnxruntime
+gunicorn
+imageio-ffmpeg
+tqdm
